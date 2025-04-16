@@ -1,0 +1,46 @@
+/* Styles for Liquidity component */
+
+.liquidity-container {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #242424;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.liquidity-header {
+  font-size: 1.875rem; /* equivalent to text-3xl */
+  line-height: 1.25; /* equivalent to leading-tight */
+}
+
+.liquidity-button {
+  border-radius: 0.5rem; /* equivalent to rounded-lg */
+  border: 1px solid transparent;
+  padding: 0.75rem 1rem; /* equivalent to px-3 py-2 */
+  font-size: 1rem; /* equivalent to text-base */
+  font-weight: 500; /* equivalent to font-medium */
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.liquidity-button:hover {
+  border-color: #646cff;
+}
+
+.liquidity-button:focus {
+  outline: 4px solid #646cff;
+}
+
+@media (prefers-color-scheme: light) {
+  .liquidity-container {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  .liquidity-button {
+    background-color: #f9f9f9;
+  }
+} 

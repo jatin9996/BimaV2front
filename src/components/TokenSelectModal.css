@@ -1,0 +1,125 @@
+/* Styles for TokenSelectModal component */
+
+.ModalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.ModalContent {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ModalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ModalTitle {
+  color: #a8a29e;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.CloseButton {
+  background: none;
+  border: none;
+  color: #a8a29e;
+  font-size: 1.125rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.SearchInput {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #a8a29e;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+.SearchInput:focus {
+  border-color: rgb(76, 130, 251);
+}
+
+.TokenList {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.TokenItem {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #a8a29e;
+  border-radius: 8px;
+}
+
+.TokenItem:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.TokenLogo {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.TokenInfo {
+  text-align: left;
+}
+
+.TokenName {
+  font-weight: 500;
+}
+
+.TokenSymbol {
+  color: #a8a29e;
+  font-size: 0.875rem;
+}
+
+.TokenPrice {
+  color: #a8a29e;
+  font-size: 0.875rem;
+  margin-left: auto;
+  padding-left: 12px;
+}
+
+.TokenRow {
+  display: flex;
+  align-items: center;
+  color: #a8a29e;
+  width: 100%;
+}
+
+.ConversionInfo {
+  color: #a8a29e;
+  font-size: 0.875rem;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-left: auto;
+}
